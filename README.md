@@ -38,8 +38,8 @@ The **Bioengineering Lab** at Loughborough University integrates **systems biolo
 | Role | Name | Research Focus | Profiles |
 | :--- | :--- | :--- | :--- |
 | **Principal Investigator** | **Dr Ahsan Islam** | Systems biology, metabolic engineering, synthetic biology & sustainable bioprocessing | [Loughborough Profile](https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/) · [Google Scholar](https://scholar.google.co.uk/citations?user=5YyHS5MAAAAJ&hl=en) <!-- · [ORCID](https://orcid.org/0000-0000-0000-0000) --> |
-| **PhD Researcher** | **Tamoghna Das** | Computational bioengineering, AI/ML & cell factory modelling *(update to exact thesis focus)* | [GitHub](https://github.com/Tamoghna12) · [Google Scholar](https://scholar.google.com/citations?user=fnuuBMwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/tamoghnadas12/) <!-- · [ORCID](https://orcid.org/0000-0000-0000-0000) --> |
-
+| **PhD Researcher** | **Tamoghna Das** | Computational bioengineering, AI/ML & cell factory modelling | [GitHub](https://github.com/Tamoghna12) · [Google Scholar](https://scholar.google.com/citations?user=fnuuBMwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/tamoghnadas12/) <!-- · [ORCID](https://orcid.org/0000-0000-0000-0000) --> |
+| **Post-Doc Researcher** | **Dr Supreeta Vijayakumar** | Computational bioengineering, Genome Scale Modelling | [GitHub](https://github.com/svijayakumar32) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=KZn12tYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/supreeta-vijayakumar/) <!-- · [ORCID](https://orcid.org/0000-0000-0000-0000) --> |
 <details>
   <summary><strong>Principal Investigator — Academic Background &amp; Training</strong></summary>
   <br>
