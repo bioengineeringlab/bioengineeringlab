@@ -1,19 +1,19 @@
 <div align="center">
 
-# Bioengineering Lab
+# Integrated Systems for Life Science and Advanced Metabolism Laboratory
 ### Department of Chemical Engineering · Loughborough University
 
 **Systems Biology · Bioinformatics · Synthetic Biology · Metabolic Engineering**
 
 <p>
-  <a href="https://bioengineeringlab.github.io/"><img src="https://img.shields.io/badge/Lab_Website-bioengineeringlab.github.io-0F766E?style=flat-square&logo=google-chrome&logoColor=white" alt="Bioengineering Lab Website"></a>
+  <a href="https://bioengineeringlab.github.io/"><img src="https://img.shields.io/badge/Lab_Website-bioengineeringlab.github.io-0F766E?style=flat-square&logo=google-chrome&logoColor=white" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory Website"></a>
   <a href="https://www.lboro.ac.uk/departments/chemical/"><img src="https://img.shields.io/badge/Loughborough_University-Chemical_Engineering-330066?style=flat-square" alt="Loughborough University Department of Chemical Engineering"></a>
   <a href="https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/"><img src="https://img.shields.io/badge/PI_Profile-Dr_Ahsan_Islam-1B365D?style=flat-square" alt="PI Institutional Profile"></a>
   <a href="https://scholar.google.co.uk/citations?user=5YyHS5MAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="PI Google Scholar"></a>
 </p>
 
 <a href="https://bioengineeringlab.github.io/">
-  <img src="https://bioengineeringlab.github.io/images/og-image.png" alt="Bioengineering Lab — Loughborough University" width="760" />
+  <img src="https://bioengineeringlab.github.io/images/og-image.png" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory — Loughborough University" width="760" />
 </a>
 
 <br /><br />
@@ -26,7 +26,7 @@
 
 ## Research Mission
 
-The **Bioengineering Lab** at Loughborough University integrates **systems biology, bioinformatics, machine learning, and synthetic biology** to design, model, and optimise microbial cell factories for sustainable bioprocessing. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/)** as the central hub for our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
+The **Integrated Systems for Life Science and Advanced Metabolism Laboratory** at Loughborough University integrates **systems biology, bioinformatics, machine learning, and synthetic biology** to design, model, and optimise microbial cell factories for sustainable bioprocessing. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/)** as the central hub for our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
 
 ### Core Research Themes
 * **Constraint-Based & Hybrid Modelling:** Genome-scale metabolic models (GEMs), flux balance analysis, and mechanistic–AI hybrid frameworks for strain optimisation.
