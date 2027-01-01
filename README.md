@@ -1,9 +1,9 @@
 <div align="center">
 
-# Integrated Systems for Life Science and Advanced Metabolism Laboratory
+# ISLAM Lab: Integrated Systems for Life Science and Advanced Metabolism Laboratory
 ### Department of Chemical Engineering · Loughborough University
 
-**Systems Biology · Bioinformatics · Synthetic Biology · Metabolic Engineering**
+**Systems Biology · Synthetic Biology · Metabolic Engineering · Machine Learning · Environmental Biotechnology**
 
 <p>
   <a href="https://bioengineeringlab.github.io/islamlab.lboro/"><img src="https://img.shields.io/badge/Lab_Website-islamlab.lboro-0F766E?style=flat-square&logo=google-chrome&logoColor=white" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory Website"></a>
@@ -26,7 +26,7 @@
 
 ## Research Mission
 
-The **Integrated Systems for Life Science and Advanced Metabolism Laboratory** at Loughborough University integrates **systems biology, bioinformatics, machine learning, and synthetic biology** to design, model, and optimise microbial cell factories for sustainable bioprocessing. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/islamlab.lboro/)** as the central hub for our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
+The **Integrated Systems for Life Science and Advanced Metabolism Laboratory (ISLAM Lab)** at Loughborough University integrates both computational and experimental approaches in **biochemical engineering, biotechnology, computational biology, bioinformatics, machine learning, systems biology, synthetic biology, metabolic engineering, bioelectrochemistry, anaerobic microbiology, and environmental biotechnology** to tackle important societal challenges relevant to sustainability, environment, and human health. Our goal is to analyse, design, engineer, model, and optimise cellular metabolism for sustainable bioprocessing, environmental bioremediation, and understanding disease mechanisms. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/islamlab.lboro/)** as the central hub for the ISLAM Lab-developed our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
 
 ### Core Research Themes
 * **Constraint-Based & Hybrid Modelling:** Genome-scale metabolic models (GEMs), flux balance analysis, and mechanistic–AI hybrid frameworks for strain optimisation.
