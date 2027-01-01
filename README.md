@@ -6,19 +6,19 @@
 **Systems Biology · Bioinformatics · Synthetic Biology · Metabolic Engineering**
 
 <p>
-  <a href="https://bioengineeringlab.github.io/"><img src="https://img.shields.io/badge/Lab_Website-bioengineeringlab.github.io-0F766E?style=flat-square&logo=google-chrome&logoColor=white" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory Website"></a>
+  <a href="https://bioengineeringlab.github.io/islamlab.lboro/"><img src="https://img.shields.io/badge/Lab_Website-islamlab.lboro-0F766E?style=flat-square&logo=google-chrome&logoColor=white" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory Website"></a>
   <a href="https://www.lboro.ac.uk/departments/chemical/"><img src="https://img.shields.io/badge/Loughborough_University-Chemical_Engineering-330066?style=flat-square" alt="Loughborough University Department of Chemical Engineering"></a>
   <a href="https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/"><img src="https://img.shields.io/badge/PI_Profile-Dr_Ahsan_Islam-1B365D?style=flat-square" alt="PI Institutional Profile"></a>
   <a href="https://scholar.google.co.uk/citations?user=5YyHS5MAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=google-scholar&logoColor=white" alt="PI Google Scholar"></a>
 </p>
 
-<a href="https://bioengineeringlab.github.io/">
-  <img src="https://bioengineeringlab.github.io/images/og-image.png" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory — Loughborough University" width="760" />
+<a href="https://bioengineeringlab.github.io/islamlab.lboro/">
+  <img src="https://bioengineeringlab.github.io/islamlab.lboro/images/og-image.png" alt="Integrated Systems for Life Science and Advanced Metabolism Laboratory — Loughborough University" width="760" />
 </a>
 
 <br /><br />
 
-**[Visit the Official Lab Website →](https://bioengineeringlab.github.io/)** · [Research](https://bioengineeringlab.github.io/research/) · [Publications (18)](https://bioengineeringlab.github.io/publications/) · [Team](https://bioengineeringlab.github.io/team/) · [News](https://bioengineeringlab.github.io/news/) · [Contact](https://bioengineeringlab.github.io/#contact)
+**[Visit the Official Lab Website →](https://bioengineeringlab.github.io/islamlab.lboro/)** · [Research](https://bioengineeringlab.github.io/islamlab.lboro/research/) · [Publications (18)](https://bioengineeringlab.github.io/islamlab.lboro/publications/) · [Team](https://bioengineeringlab.github.io/islamlab.lboro/team/) · [News](https://bioengineeringlab.github.io/islamlab.lboro/news/) · [Contact](https://bioengineeringlab.github.io/islamlab.lboro/#contact)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 ## Research Mission
 
-The **Integrated Systems for Life Science and Advanced Metabolism Laboratory** at Loughborough University integrates **systems biology, bioinformatics, machine learning, and synthetic biology** to design, model, and optimise microbial cell factories for sustainable bioprocessing. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/)** as the central hub for our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
+The **Integrated Systems for Life Science and Advanced Metabolism Laboratory** at Loughborough University integrates **systems biology, bioinformatics, machine learning, and synthetic biology** to design, model, and optimise microbial cell factories for sustainable bioprocessing. This GitHub portal complements our **[official laboratory website](https://bioengineeringlab.github.io/islamlab.lboro/)** as the central hub for our open-source computational pipelines, genome-scale metabolic models, reproducible manuscript figure suites, and curated benchmark datasets.
 
 ### Core Research Themes
 * **Constraint-Based & Hybrid Modelling:** Genome-scale metabolic models (GEMs), flux balance analysis, and mechanistic–AI hybrid frameworks for strain optimisation.
@@ -39,9 +39,9 @@ The **Integrated Systems for Life Science and Advanced Metabolism Laboratory** a
 
 | Role | Name | Research Focus | Profiles |
 | :--- | :--- | :--- | :--- |
-| **Principal Investigator** | **[Dr Ahsan Islam](https://bioengineeringlab.github.io/team/dr-ahsan-islam/)** | Systems biology, metabolic engineering, synthetic biology & sustainable bioprocessing | [Loughborough Profile](https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/) · [Google Scholar](https://scholar.google.co.uk/citations?user=5YyHS5MAAAAJ&hl=en) |
-| **Post-Doc Researcher** | **[Dr Supreeta Vijayakumar](https://bioengineeringlab.github.io/team/dr-supreeta-vijayakumar/)** | Computational bioengineering, Genome Scale Modelling | [GitHub](https://github.com/svijayakumar32) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=KZn12tYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/supreeta-vijayakumar/) |
-| **PhD Researcher** | **[Tamoghna Das](https://bioengineeringlab.github.io/team/tamoghna-das/)** | Computational bioengineering, AI/ML & cell factory modelling | [GitHub](https://github.com/Tamoghna12) · [Google Scholar](https://scholar.google.com/citations?user=fnuuBMwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/tamoghnadas12/) |
+| **Principal Investigator** | **[Dr Ahsan Islam](https://bioengineeringlab.github.io/islamlab.lboro/team/dr-ahsan-islam/)** | Systems biology, metabolic engineering, synthetic biology & sustainable bioprocessing | [Loughborough Profile](https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/) · [Google Scholar](https://scholar.google.co.uk/citations?user=5YyHS5MAAAAJ&hl=en) |
+| **Post-Doc Researcher** | **[Dr Supreeta Vijayakumar](https://bioengineeringlab.github.io/islamlab.lboro/team/dr-supreeta-vijayakumar/)** | Computational bioengineering, Genome Scale Modelling | [GitHub](https://github.com/svijayakumar32) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=KZn12tYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/supreeta-vijayakumar/) |
+| **PhD Researcher** | **[Tamoghna Das](https://bioengineeringlab.github.io/islamlab.lboro/team/tamoghna-das/)** | Computational bioengineering, AI/ML & cell factory modelling | [GitHub](https://github.com/Tamoghna12) · [Google Scholar](https://scholar.google.com/citations?user=fnuuBMwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/tamoghnadas12/) |
 
 <details>
   <summary><strong>Principal Investigator — Academic Background &amp; Training</strong></summary>
@@ -64,7 +64,7 @@ Manuscript-associated codebases are version-controlled on GitHub and archived vi
 
 | Repository | Scope & Methodology | Associated Publication / Site | Archive / DOI | Licence |
 | :--- | :--- | :--- | :--- | :--- |
-| [`bioengineeringlab.github.io`](https://github.com/bioengineeringlab/bioengineeringlab.github.io) | Official lab website built with Astro 5, Preact, Tailwind CSS v4 & Pagefind (18 publications, team profiles, news, open science) | [bioengineeringlab.github.io](https://bioengineeringlab.github.io/) | — | MIT |
+| [`bioengineeringlab.github.io`](https://github.com/bioengineeringlab/bioengineeringlab.github.io) | Official lab website built with Astro 5, Preact, Tailwind CSS v4 & Pagefind (18 publications, team profiles, news, open science) | [bioengineeringlab.github.io/islamlab.lboro](https://bioengineeringlab.github.io/islamlab.lboro/) | — | MIT |
 | *Forthcoming* | *Public computational pipelines, genome-scale models, and reproducible manuscript figure archives will be indexed here upon release.* | — | — | MIT / CC-BY-4.0 |
 
 ---
@@ -95,4 +95,4 @@ We adhere to FAIR (Findable, Accessible, Interoperable, Reusable) research softw
 
 ## Collaborations & Prospective Members
 
-We welcome enquiries from prospective PhD students, postdoctoral fellows, and academic or industrial collaborators working at the interface of metabolic engineering, synthetic biology, and computational modelling. Reach us via **[bioengineeringlab.github.io/#contact](https://bioengineeringlab.github.io/#contact)**, or contact **Dr Ahsan Islam** via his [Loughborough University staff profile](https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/).
+We welcome enquiries from prospective PhD students, postdoctoral fellows, and academic or industrial collaborators working at the interface of metabolic engineering, synthetic biology, and computational modelling. Reach us via **[bioengineeringlab.github.io/islamlab.lboro/#contact](https://bioengineeringlab.github.io/islamlab.lboro/#contact)**, or contact **Dr Ahsan Islam** via his [Loughborough University staff profile](https://www.lboro.ac.uk/departments/chemical/staff/ahsan-islam/).
