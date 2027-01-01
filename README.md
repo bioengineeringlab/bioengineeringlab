@@ -64,7 +64,7 @@ Manuscript-associated codebases are version-controlled on GitHub and archived vi
 
 | Repository | Scope & Methodology | Associated Publication / Site | Archive / DOI | Licence |
 | :--- | :--- | :--- | :--- | :--- |
-| [`bioengineeringlab.github.io`](https://github.com/bioengineeringlab/bioengineeringlab.github.io) | Official lab website built with Astro 5, Preact, Tailwind CSS v4 & Pagefind (18 publications, team profiles, news, open science) | [bioengineeringlab.github.io/islamlab.lboro](https://bioengineeringlab.github.io/islamlab.lboro/) | — | MIT |
+| [`islamlab.lboro`](https://github.com/bioengineeringlab/islamlab.lboro) | Official lab website built with Astro 5, Preact, Tailwind CSS v4 & Pagefind (18 publications, team profiles, news, open science) | [bioengineeringlab.github.io/islamlab.lboro](https://bioengineeringlab.github.io/islamlab.lboro/) | — | MIT |
 | *Forthcoming* | *Public computational pipelines, genome-scale models, and reproducible manuscript figure archives will be indexed here upon release.* | — | — | MIT / CC-BY-4.0 |
 
 ---
