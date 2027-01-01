@@ -50,7 +50,7 @@ The **Integrated Systems for Life Science and Advanced Metabolism Laboratory (IS
     <li><strong>2022–Present:</strong> Senior Lecturer in Biochemical Engineering, Loughborough University</li>
     <li><strong>2017–2022:</strong> Lecturer in Biochemical Engineering, Loughborough University</li>
     <li><strong>2014–2017:</strong> Postdoctoral Researcher, Massachusetts Institute of Technology (MIT) — <em>Metabolic Engineering &amp; Synthetic Biology (Profs. G. Stephanopoulos &amp; K. L. J. Prather)</em></li>
-    <li><strong>2014:</strong> PhD, Genome &amp; Systems Biology and Bioinformatics, University of Toronto — <em>UofT Graduate Fellow (Profs. R. Mahadevan &amp; E. Edwards)</em></li>
+    <li><strong>2014:</strong> PhD, Genome &amp; Systems Biology and Bioinformatics, University of Toronto — <em>UofT Graduate Fellow (Profs. R. Mahadevan &amp; E. A. Edwards)</em></li>
     <li><strong>2005:</strong> MSc &amp; DIC, Advanced Chemical Engineering with Biotechnology, Imperial College London — <em>Commonwealth Scholar</em></li>
     <li><strong>2003:</strong> BSc Eng. (Hons.), Chemical Engineering, Bangladesh University of Engineering and Technology (BUET)</li>
   </ul>
